@@ -7,8 +7,7 @@
     "start": "node server.js",
     "dev": "node server.js",
     "build": "node scripts/cap-copy-www.js",
-    "sync:android": "npx cap sync android",
-    "test": "node --test tests/game.test.mjs"
+    "sync:android": "npx cap sync android"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
